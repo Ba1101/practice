@@ -1,0 +1,40 @@
+# ===== 操作系统生成的文件 =====
+.DS_Store
+Thumbs.db
+desktop.ini
+Desktop.ini
+
+# ===== 编辑器 / IDE =====
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.bak
+
+# ===== 日志文件 =====
+*.log
+logs/
+*.log.*
+
+# ===== 临时 / 缓存文件 =====
+*.tmp
+*.temp
+*.cache
+__pycache__/
+*.pyc
+*.pyo
+
+# ===== 环境变量 / 密钥（不要提交） =====
+.env
+.env.*
+*.local
+*.pem
+*.key
+
+# ===== 构建产物 / 依赖（按需取消注释） =====
+# node_modules/
+# dist/
+# build/
+# out/
+# target/
